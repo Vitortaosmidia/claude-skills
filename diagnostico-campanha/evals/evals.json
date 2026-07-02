@@ -1,0 +1,20 @@
+{
+  "skill_name": "diagnostico-campanha",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Aqui os dados da minha campanha dos últimos 7 dias: 101.887 impressões, 1.128 cliques no link, 734 sessões, 139 checkouts iniciados, 26 compras. O produto custa R$297. Me diz o que tá travando.",
+      "expected_output": "Calcular as 5 métricas do funil, mostrar tabela com status (bom/médio/gargalo), identificar Connect Rate como gargalo (65% vs benchmark 90%), diagnosticar problema técnico ou de inconsistência LP vs anúncio, dar plano de ação priorizado"
+    },
+    {
+      "id": 2,
+      "prompt": "Campanha de vendas meta ads: impressões 45.200, cliques 890, sessões 810, checkouts 58, compras 4. Produto de R$497.",
+      "expected_output": "Calcular funil: CTR ~1.97% (bom), Connect Rate ~91% (bom), Pág→Checkout ~7.2% (gargalo), Conv Checkout ~6.9% (gargalo), Taxa Conv ~0.49% (gargalo para ticket R$497, benchmark bom é 1.5%). Diagnosticar problema na LP e/ou checkout"
+    },
+    {
+      "id": 3,
+      "prompt": "Minha campanha no meta tem os seguintes dados essa semana: 28.500 impressões, 142 cliques, sessões 118, checkouts 31, compras 9. Produto de R$97. O que eu faço?",
+      "expected_output": "Calcular funil: CTR ~0.5% (gargalo crítico), Connect Rate ~83% (médio), Pág→Checkout ~26% (bom), Conv Checkout ~29% (bom). Diagnóstico: problema de criativo, CTR é o gargalo. LP e checkout estão funcionando bem — não mexer neles."
+    }
+  ]
+}
