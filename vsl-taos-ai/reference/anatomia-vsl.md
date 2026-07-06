@@ -37,6 +37,48 @@ O primeiro dos 30 segundos decide se a pessoa fica. Entregue a maior promessa po
 - **Modelo 2:** "demonstração prática da metodologia que eu apliquei pra me tornar auditor fiscal, sem gastar um real com mentoria e conciliando com 40h de CLT".
 - **Ênfase:** Modo A abre com promessa grande + tendência/novidade. Modo B abre com demonstração + credibilidade crua.
 
+> **O Bloco 1 é o "lead" da VSL** (termo de copy de resposta direta, Masterson & Forde,
+> *Great Leads*). Nada a ver com "lead" de marketing (contato/prospect). O lead é a abertura,
+> os primeiros 30 a 60 segundos que decidem se a pessoa fica ou fecha o vídeo. É o pedaço de
+> **maior alavancagem** da VSL inteira: 70 a 80% da audiência sai antes de 1 minuto. Se o lead
+> não fisga, o resto do roteiro não importa. Por isso o lead é o que mais se testa (ver os 4
+> tipos abaixo e o protocolo de teste no SKILL.md).
+
+#### Os 4 tipos de lead (abertura testável)
+
+Cada tipo casa melhor com um nível de consciência. São **intercambiáveis**: troca só a abertura
+e mantém o corpo da VSL idêntico do Bloco 2 pra baixo. Sempre entregue os 4 junto com a VSL.
+
+- **Lead de Notícia / Proclamação.** Abre com um fato novo, tendência, mudança, edital que tá
+  vindo. Cria urgência e "algo mudou, presta atenção agora". Melhor para: público que já sabe
+  que quer o resultado, momento com gancho de atualidade real. *(É o que o Modelo 1 faz: "o
+  algoritmo mudou, a tendência pra 2026...", "o CEO do Instagram confirmou".)* Consciência:
+  solução/produto.
+
+- **Lead de História.** Abre com uma cena, um personagem, um momento de virada. Fisga pela
+  curiosidade narrativa ("o que aconteceu?"). Melhor para: tráfego frio, consciência baixa,
+  ticket emocional. *(É o Modo A: Ana Fran saindo de casa aos 20, 800 posts sem crescer.)*
+  Consciência: inconsciente do problema / consciente do problema.
+
+- **Lead de Problema / Dor.** Abre agitando a dor específica que tira o sono do avatar, antes
+  de qualquer solução. Fisga por identificação ("é exatamente isso que eu sinto"). Melhor para:
+  consciente do problema mas não da solução. Consciência: consciente do problema.
+
+- **Lead de Segredo / Mecanismo.** Abre revelando que existe um "como" diferente, um método/
+  descoberta que explica por que os outros falham. Fisga pela promessa de um atalho que ninguém
+  contou. Melhor para: quem já tentou outras soluções, nicho racional. *(É o coração do Modelo
+  2: "não confunda método com planejamento".)* Consciência: consciente da solução / do produto.
+
+**Casamento rápido consciência → lead pra priorizar no teste:**
+- Inconsciente do problema → História.
+- Consciente do problema → Dor ou História.
+- Consciente da solução → Segredo/Mecanismo ou Notícia.
+- Consciente do produto → Notícia (com oferta/urgência).
+
+**No frio, hipótese de partida:** História e Dor costumam segurar mais que Notícia. Mas se
+houver gancho de atualidade real (edital, mudança, data), a Notícia ganha urgência e vale muito
+no timing. Suba os 3 mais fortes primeiro, deixe o quarto pro segundo round.
+
 ### 2. Callout de público (qualificação de entrada)
 Diga pra quem serve, incluindo os dois extremos, pra ninguém se excluir cedo.
 - **Modelo 1:** "funciona pra perfil pequeno começando agora E pra perfil antigo que acha que já era".

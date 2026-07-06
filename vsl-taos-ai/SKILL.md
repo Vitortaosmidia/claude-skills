@@ -144,13 +144,48 @@ Adapte a ordem e a ênfase ao nível de consciência do avatar (a anatomia expli
 Entregue o roteiro **completo, em texto puro pra teleprompter**, com os títulos de bloco
 entre colchetes só como guia de gravação.
 
+### Passo 3.5 — Gerar os 4 leads pra teste (sempre)
+
+O **lead** é a abertura da VSL (Bloco 1), os primeiros 30 a 60 segundos. Não confunda com
+"lead" de marketing (contato). É o pedaço de maior alavancagem: 70 a 80% da audiência sai
+antes de 1 minuto. Por isso a skill **sempre** entrega, junto com a VSL, 4 leads alternativos
+prontos pra testar. (Os 4 tipos e o casamento com consciência estão na anatomia.)
+
+Depois do roteiro completo, anexe uma seção `=== LEADS PRA TESTE ===` com os 4 leads, cada um
+de um tipo diferente e casado com o nível de consciência do avatar:
+
+```
+[LEAD A — Notícia/Proclamação]
+[LEAD B — História]
+[LEAD C — Problema/Dor]
+[LEAD D — Segredo/Mecanismo]
+```
+
+Regras dos leads de teste:
+- **Intercambiáveis:** cada lead substitui SÓ a abertura. O corpo da VSL (do Bloco 2 pra baixo)
+  fica idêntico. A pessoa grava 4 aberturas e cola no mesmo corpo.
+- Cada lead completo em texto puro pra teleprompter, mesma voz falada da VSL.
+- Um deles pode ser o mesmo Bloco 1 que você já escreveu no roteiro (marque qual).
+- Ordene por hipótese: o mais forte pro nível de consciência do avatar primeiro.
+
+Feche essa seção com o **protocolo de teste** (curto, do jeito abaixo):
+
+> Como testar: mantenha o corpo da VSL idêntico e grave só as 4 aberturas como vídeos
+> separados. Suba os 4 como criativos apontando pra mesma página. Olhe dois números: (1)
+> **retenção aos 30 e 60s** — diz qual lead segura mais gente (o teste do lead em si); (2)
+> **CPA no checkout** — diz qual lead traz quem compra, não só quem assiste. Retenção alta com
+> venda baixa acontece (curiosidade que não converte). **O vencedor é o de melhor CPA, não o de
+> maior retenção.** No frio, comece por 3 leads e deixe o quarto pro segundo round.
+
 ### Passo 4 — Revisar
 
 Depois de entregar, ofereça:
 - Revisar bloco a bloco
 - Encurtar / alongar
 - Refazer a abertura com outro ângulo (a abertura é o que mais importa)
-- Gerar variações do hook pra testar
+- Gerar 2 ou 3 variações de cada lead, mudando só a **primeira frase** (o gancho que para o
+  scroll), pra ter mais munição de teste
+- Montar os criativos de anúncio (imagem + copy) que levam pra cada lead
 
 ---
 
@@ -165,4 +200,6 @@ Depois de entregar, ofereça:
 - [ ] A garantia reverte o risco?
 - [ ] A urgência é real?
 - [ ] O fechamento dá os dois caminhos (agir vs se arrepender)?
+- [ ] Anexei os 4 leads pra teste (Notícia, História, Dor, Mecanismo) + o protocolo?
+- [ ] Os 4 leads são intercambiáveis (trocam só a abertura, corpo idêntico)?
 - [ ] Zero travessões. Linguagem falada. Especificidade em tudo.
