@@ -27,6 +27,52 @@ Este é um processo iterativo e passo a passo. Nunca pule etapas. Nunca gere o p
 | `references/hook-templates.md` | Templates de hooks organizados por tipo | Step 4 |
 | `references/linkedin-examples.md` | Posts reais já publicados pelo Vitor — bússola estilística definitiva | Steps 3, 5 |
 | `references/vitor-profile-background.md` | Background do Vitor/Taos AI, o que já foi feito, o que diferencia | Steps 3, 5 (quando ângulo pessoal for relevante) |
+| `references/lead-magnet-formatos.md` | Os 5 tipos de formato de material (escrito, visual, vídeo/áudio, interativo, vivo) | Step -1 |
+| `references/lead-magnet-estrutura.md` | Esqueleto do material que a pessoa recebe (não o post, o recurso em si) | Step -1, Step 6 |
+
+---
+
+## Step -1: Ideação de Lead Magnet (opcional)
+
+Este step só roda quando o Vitor pede uma ideia de lead magnet sem ter material ainda
+(ex: "preciso de uma ideia de lead magnet", "não sei que lead magnet criar essa
+semana"). Se o Vitor já chegou com material, ideia ou transcript prontos, pule direto
+pro Step 0: este step não é obrigatório no fluxo.
+
+**Antes deste step, leia:**
+1. `references/icp-ideal-customer-profile.md`
+2. `references/lead-magnet-formatos.md`
+
+**1. Confirmar o ICP e a dor a atacar.** Se já estiver claro pelo pedido do Vitor, só
+confirme em 1 frase. Se não, pergunte: para quem é esse lead magnet, e que tipo de
+problema ele enfrenta?
+
+**2. Sugerir de 3 a 5 problemas candidatos.** Cada problema avaliado nestes critérios:
+- Pequeno e específico (não "resolver outbound", e sim "resolver a qualificação de
+  leads que chegam via formulário")
+- Frequente (a dor aparece com regularidade, não é evento raro)
+- Doloroso (custa tempo ou dinheiro real pro ICP)
+- Mal servido (pouca gente fala sobre isso, ou as soluções que existem são ruins/caras)
+
+Apresentar cada problema com 1 frase de porquê ele atende os critérios acima.
+
+**3. Aguardar a escolha do Vitor** entre os problemas sugeridos.
+
+**4. Sugerir o formato.** Usando `lead-magnet-formatos.md`, sugerir 1-2 formatos que
+resolvem esse problema com menos fricção pro leitor e mais facilidade de produção pro
+Vitor. Perguntar qual ele prefere (ou se já tem preferência, seguir com ela).
+
+**5. Aguardar a escolha do formato.**
+
+**6. Propor o esqueleto do material.** Ler `references/lead-magnet-estrutura.md` e
+preencher o esqueleto pra esse problema+formato específico: título e o que cada bloco
+(Introdução, Conteúdo principal, Links de apoio, CTA) deve cobrir. Sem escrever o
+conteúdo final de cada bloco, só a estrutura.
+
+**Aguarde a aprovação do esqueleto antes de seguir.**
+
+O problema escolhido, o formato e o esqueleto aprovado viram o "material" que
+alimenta o Step 0 a seguir.
 
 ---
 
@@ -99,6 +145,11 @@ Faça as opções genuinamente diferentes. Puxe de temas distintos do material, 
 3. `references/vitor-profile-background.md` (scan rápido)
 4. `references/icp-ideal-customer-profile.md`
 
+**Se o outcome definido no Step 2 é entregar um recurso em troca de comentário (lead
+magnet), pule os quatro frameworks abaixo e vá direto pra seção "Framework de Lead
+Magnet" no fim deste step.** Pra qualquer outro tipo de post, siga com os quatro
+frameworks normalmente.
+
 Apresente os quatro frameworks com descrição de *como esse post específico fluiria* em cada um. Para cada framework, escreva 3-5 bullets descrevendo o que cada seção cobriria. É um esqueleto — não um rascunho.
 
 ### Os Quatro Frameworks
@@ -117,12 +168,33 @@ Melhor para: histórias de transformação. Funciona muito bem para cases de cli
 
 **Aguarde a escolha do Vitor antes de seguir.**
 
+### Framework de Lead Magnet
+
+Quando o post é lead magnet, não usar os quatro frameworks acima: usar direto esta
+estrutura, validada especificamente pra esse tipo de post:
+
+**Hook → Promessa → Solução → CTA**
+
+- **Hook**: mostra que o material é raro e valioso (ver templates 1.1-1.9 no Step 4)
+- **Promessa**: o que o leitor recebe, conectada diretamente ao hook, geralmente que a
+  entrega é gratuita
+- **Solução**: lista escaneável do que tem dentro do material (bullets curtos, um por
+  linha)
+- **CTA**: pede o comentário, mecânica de entrega decidida no Step 5/Step 6
+
+Escreva o esqueleto (3-5 bullets) de como esse post específico preencheria cada uma
+dessas 4 partes, do mesmo jeito que os frameworks acima. Não precisa apresentar como
+"opção entre várias": pra lead magnet essa é a estrutura, sem escolha de framework.
+
 ---
 
 ## Step 4: Definir o Hook
 
 **Antes deste step, leia:**
 1. `references/hook-templates.md` — leia com atenção. Estude cada categoria e template.
+   A seção "1. Hooks de Lead Magnet" tem 9 templates (1.1 a 1.9); use a tabela
+   "Referência Rápida" no fim do arquivo pra escolher os mais adequados ao ângulo do
+   post.
 2. `references/icp-ideal-customer-profile.md` (refresh nas dores do público)
 
 **Brevidade é tudo.** Hooks curtos — máximo 1-3 linhas.
@@ -201,17 +273,71 @@ Apresente o post no artifact. Pergunte:
 - Tem alguma seção para afiar?
 - Quer testar um hook diferente?
 
+Se o post é lead magnet, pergunte também: quer registrar esse lead magnet no
+Calendário de conteúdo agora (Step 6)?
+
+---
+
+## Step 6: Registrar no Calendário de Conteúdo (opcional, só pra lead magnet)
+
+Só roda se o Vitor confirmar que quer registrar. Post que não é lead magnet não usa
+este step.
+
+**1. Consultar o schema do banco.** Rodar `mcp__notion__API-retrieve-a-database` com
+`database_id` = `3b4d23fb-42db-801a-bae8-d4317821f230`. Ler as opções reais das
+propriedades `Status` e `Canal` (ou nomes equivalentes que aparecerem no schema: os
+nomes exatos das propriedades podem ter mudado desde este plano ser escrito). **Nunca
+assumir um valor de select sem ter lido o schema real nesta chamada.**
+
+Se a chamada falhar (404, permissão, etc): avisar o Vitor que o Notion não está
+acessível nesta sessão (geralmente sinal de conector preso no workspace errado, ver
+`references/what-we-do-offer.md` se houver nota sobre isso, ou perguntar ao Vitor
+diretamente) e parar o Step 6 aqui. O post já foi entregue no Step 5, isso não trava
+o resultado principal.
+
+**2. Criar a página.** Rodar `mcp__notion__API-post-page` com:
+- `parent`: `{"type": "database_id", "database_id": "3b4d23fb-42db-801a-bae8-d4317821f230"}`
+- `properties`: título = título do lead magnet; `Canal` = o valor equivalente a
+  "LinkedIn" encontrado no schema; `Status` = o valor mais próximo de
+  "rascunho"/"planejado" encontrado no schema (nunca o valor equivalente a
+  "Publicado", esta skill não publica nada); `Data de Criação` = data de hoje, se essa
+  propriedade existir no schema.
+
+**3. Popular o corpo da página.** Rodar `mcp__notion__API-patch-block-children` no
+`block_id` da página recém-criada, adicionando um toggle block por seção, nesta ordem:
+
+- 📝 Descrição/Brief: resumo de 2-3 frases do problema e ICP atacados (do Step -1, se
+  rodou; se o Vitor trouxe material pronto sem passar pelo Step -1, resumir a partir do
+  Step 1)
+- 🎯 Título e criativo: o título do lead magnet
+- 📄 Página de Entrega: o esqueleto de `references/lead-magnet-estrutura.md`,
+  preenchido pra esse material específico (reaproveitar o que foi produzido no Step -1,
+  se rodou)
+- ✍️ Copy do post: o texto final do post, exatamente como saiu do Step 5
+- 🔗 Link do Tally: `🔲 preencher depois de criar o Tally`
+- 🖼️ Mídia do post: `🔲 preencher`
+- 💬 DMs de entrega: `🔲 preencher`
+- ✅ Checklist de publicação: lista com estes itens, todos desmarcados: "Brief
+  estruturado", "Material criado e revisado", "Arquivos no Drive (pasta pública)",
+  "Copy aprovada", "Tally criado", "Página de entrega publicada na web", "Redirect do
+  Tally configurado e testado ponta a ponta", "Mídia do post finalizada", "Publicado no
+  LinkedIn", "Link do post preenchido na propriedade acima"
+
+**4. Confirmar pro Vitor** com o link da página criada.
+
 ---
 
 ## Resumo do Processo
 
 | Step | O que acontece | Vitor escolhe entre |
 |---|---|---|
+| -1 | (opcional) Ideação de lead magnet: problema, formato, esqueleto do material | 3-5 problemas, depois formato |
 | 0 | Capturar material | — |
 | 1 | Analisar conteúdo internamente | — |
 | 2 | Sugerir outcomes para o leitor | 10 opções |
-| 3 | Sugerir frameworks de escrita | 4 frameworks com esqueletos |
+| 3 | Sugerir frameworks de escrita (ou framework de lead magnet, se aplicável) | 4 frameworks com esqueletos, ou 1 esqueleto de lead magnet |
 | 4 | Sugerir hooks | 10 opções |
 | 5 | Escrever o post | Artifact para iterar |
+| 6 | (opcional, só lead magnet) Registrar no Calendário de conteúdo | — |
 
 **Regra de ouro:** Nunca pule um step. O processo existe porque cada decisão constrói a próxima.
