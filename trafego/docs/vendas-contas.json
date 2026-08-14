@@ -1,0 +1,40 @@
+{
+  "clientes": [
+    {
+      "nome": "Filipe",
+      "plataforma": "hotmart",
+      "env_client_id": "HOTMART_CLIENT_ID_FILIPE",
+      "env_client_secret": "HOTMART_CLIENT_SECRET_FILIPE",
+      "produto": "Plataforma OCI / O Cara do ICMS",
+      "producer_esperado": "OCI Consultoria e Treinamento Tributário LTDA",
+      "observacoes": "Meta Ads: act_262651981464132 (Ca 01 - Filipe Rocha Bm1 - CONTA PRINCIPAL). Assinatura (Mensal ~R$50-72 / Anual ~R$506-727, classificar por preco >=500). API retorna renovacoes junto (recurrency_number>1) - filtrar por recurrency_number<=1 pra comparar com o pixel do Meta, que so ve venda nova."
+    },
+    {
+      "nome": "Beto",
+      "plataforma": "hotmart",
+      "env_client_id": "HOTMART_CLIENT_ID_BETO",
+      "env_client_secret": "HOTMART_CLIENT_SECRET_BETO",
+      "produto": "Cadernos/combos concursos de tribunais (TRT-PI, TRF-3, TJ-CE, TJ-SP) + assinaturas",
+      "producer_esperado": "Beto e Equipe Caderno do Aprovado",
+      "observacoes": "Meta Ads: act_616592843903282. purchase.tracking.source traz o nome da campanha Meta embutido (ex: 'ig|social|Teste - [GERAL] [CP MAE] [CBO] [ESCALA] lovable|link_in_bio|<campaign_id>') em ~27% das vendas - usar pra cruzar direto com a campanha, quando presente."
+    },
+    {
+      "nome": "Gaby",
+      "plataforma": "kiwify",
+      "env_client_id": "KIWIFY_CLIENT_ID_GABY",
+      "env_client_secret": "KIWIFY_CLIENT_SECRET_GABY",
+      "env_account_id": "KIWIFY_ACCOUNT_ID_GABY",
+      "produto": "CVE - Comunidade Você Escrevente (+ order bumps: Fichas de Revisão TJSP, Correção de Redação, Questões de Legislação Interna, TRF3 Plano de Estudos)",
+      "observacoes": "Meta Ads: act_1473401233522179. Sem campo de assinatura/recorrencia observado - cada venda e uma compra distinta. Sem tracking.source/UTM disponivel via API (diferente da Hotmart) - nao da pra cruzar direto com campanha especifica ainda."
+    },
+    {
+      "nome": "Gabaritando",
+      "plataforma": "hotmart",
+      "env_client_id": "HOTMART_CLIENT_ID_GABARITANDO",
+      "env_client_secret": "HOTMART_CLIENT_SECRET_GABARITANDO",
+      "produto": "Mentorias GCM (Guarda Civil Municipal) - Ipatinga, Juiz de Fora etc.",
+      "producer_esperado": "Benmas Educacional",
+      "observacoes": "Meta Ads: act_1249585523222301 (CA - Wagner Concursos Reserva). Vendas por produto/mentoria especifica, sem padrao mensal/anual fixo."
+    }
+  ]
+}
