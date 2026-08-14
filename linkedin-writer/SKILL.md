@@ -27,7 +27,7 @@ Este é um processo iterativo e passo a passo. Nunca pule etapas. Nunca gere o p
 | `references/hook-templates.md` | Templates de hooks organizados por tipo | Step 4 |
 | `references/linkedin-examples.md` | Posts reais já publicados pelo Vitor — bússola estilística definitiva | Steps 3, 5 |
 | `references/vitor-profile-background.md` | Background do Vitor/Taos AI, o que já foi feito, o que diferencia | Steps 3, 5 (quando ângulo pessoal for relevante) |
-| `references/lead-magnet-formatos.md` | Os 5 tipos de formato de material (escrito, visual, vídeo/áudio, interativo, vivo) | Step -1 |
+| `references/lead-magnet-formatos.md` | As 5 categorias de formato de material (escrito, visual, vídeo/áudio, interativo, vivo) | Step -1 |
 | `references/lead-magnet-estrutura.md` | Esqueleto do material que a pessoa recebe (não o post, o recurso em si) | Step -1, Step 6 |
 
 ---
@@ -58,13 +58,13 @@ Apresentar cada problema com 1 frase de porquê ele atende os critérios acima.
 
 **Aguarde a escolha do Vitor antes de seguir.**
 
-**4. Sugerir o formato.** Usando `lead-magnet-formatos.md`, sugerir 1-2 formatos que
+**3. Sugerir o formato.** Usando `lead-magnet-formatos.md`, sugerir 1-2 formatos que
 resolvem esse problema com menos fricção pro leitor e mais facilidade de produção pro
 Vitor. Perguntar qual ele prefere (ou se já tem preferência, seguir com ela).
 
 **Aguarde a escolha do Vitor antes de seguir.**
 
-**6. Propor o esqueleto do material.** Ler `references/lead-magnet-estrutura.md` e
+**4. Propor o esqueleto do material.** Ler `references/lead-magnet-estrutura.md` e
 preencher o esqueleto pra esse problema+formato específico: título e o que cada bloco
 (Introdução, Conteúdo principal, Links de apoio, CTA) deve cobrir. Sem escrever o
 conteúdo final de cada bloco, só a estrutura.
@@ -168,7 +168,7 @@ Melhor para: histórias de transformação. Funciona muito bem para cases de cli
 
 **Aguarde a escolha do Vitor antes de seguir.**
 
-### Framework de Lead Magnet
+### Framework de Lead Magnet (só quando o post é lead magnet)
 
 Quando o post é lead magnet, não usar os quatro frameworks acima: usar direto esta
 estrutura, validada especificamente pra esse tipo de post:
@@ -185,6 +185,8 @@ estrutura, validada especificamente pra esse tipo de post:
 Escreva o esqueleto (3-5 bullets) de como esse post específico preencheria cada uma
 dessas 4 partes, do mesmo jeito que os frameworks acima. Não precisa apresentar como
 "opção entre várias": pra lead magnet essa é a estrutura, sem escolha de framework.
+
+**Aguarde a aprovação do esqueleto antes de seguir.**
 
 ---
 
@@ -290,14 +292,16 @@ nomes exatos das propriedades podem ter mudado desde este plano ser escrito). **
 assumir um valor de select sem ter lido o schema real nesta chamada.**
 
 Se a chamada falhar (404, permissão, etc): avisar o Vitor que o Notion não está
-acessível nesta sessão (geralmente sinal de conector preso no workspace errado, ver
-`references/what-we-do-offer.md` se houver nota sobre isso, ou perguntar ao Vitor
-diretamente) e parar o Step 6 aqui. O post já foi entregue no Step 5, isso não trava
-o resultado principal.
+acessível nesta sessão (geralmente sinal de conector preso no workspace errado, ou
+perguntar ao Vitor diretamente) e parar o Step 6 aqui. O post já foi entregue no
+Step 5, isso não trava o resultado principal.
 
 **2. Criar a página.** Rodar `mcp__notion__API-post-page` com:
 - `parent`: `{"type": "database_id", "database_id": "3b4d23fb-42db-801a-bae8-d4317821f230"}`
-- `properties`: título = título do lead magnet; `Canal` = o valor equivalente a
+- `properties`: título = título do lead magnet (do esqueleto aprovado no Step -1, se
+  rodou; se o Vitor trouxe material pronto sem passar pelo Step -1, derivar o título do
+  outcome/hook definidos nos Steps 2/4 e confirmar com o Vitor antes de criar a
+  página); `Canal` = o valor equivalente a
   "LinkedIn" encontrado no schema; `Status` = o valor mais próximo de
   "rascunho"/"planejado" encontrado no schema (nunca o valor equivalente a
   "Publicado", esta skill não publica nada); `Data de Criação` = data de hoje, se essa
@@ -312,7 +316,8 @@ o resultado principal.
 - 🎯 Título e criativo: o título do lead magnet
 - 📄 Página de Entrega: o esqueleto de `references/lead-magnet-estrutura.md`,
   preenchido pra esse material específico (reaproveitar o que foi produzido no Step -1,
-  se rodou)
+  se rodou; se não rodou e não há esqueleto pra reaproveitar, deixar esta seção como
+  `🔲 preencher`, sem inventar estrutura)
 - ✍️ Copy do post: o texto final do post, exatamente como saiu do Step 5
 - 🔗 Link do Tally: `🔲 preencher depois de criar o Tally`
 - 🖼️ Mídia do post: `🔲 preencher`
