@@ -56,20 +56,20 @@ problema ele enfrenta?
 
 Apresentar cada problema com 1 frase de porquê ele atende os critérios acima.
 
-**3. Aguardar a escolha do Vitor** entre os problemas sugeridos.
+**Aguarde a escolha do Vitor antes de seguir.**
 
 **4. Sugerir o formato.** Usando `lead-magnet-formatos.md`, sugerir 1-2 formatos que
 resolvem esse problema com menos fricção pro leitor e mais facilidade de produção pro
 Vitor. Perguntar qual ele prefere (ou se já tem preferência, seguir com ela).
 
-**5. Aguardar a escolha do formato.**
+**Aguarde a escolha do Vitor antes de seguir.**
 
 **6. Propor o esqueleto do material.** Ler `references/lead-magnet-estrutura.md` e
 preencher o esqueleto pra esse problema+formato específico: título e o que cada bloco
 (Introdução, Conteúdo principal, Links de apoio, CTA) deve cobrir. Sem escrever o
 conteúdo final de cada bloco, só a estrutura.
 
-**Aguarde a aprovação do esqueleto antes de seguir.**
+**Aguarde a aprovação do Vitor antes de seguir.**
 
 O problema escolhido, o formato e o esqueleto aprovado viram o "material" que
 alimenta o Step 0 a seguir.
