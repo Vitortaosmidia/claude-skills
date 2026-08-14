@@ -113,6 +113,44 @@ Mas quase ninguém mostra [ângulo diferente/mais avançado/mais prático].
 
 ---
 
+### 1.7 Tempo Investido + Estudo
+
+**Por que funciona:** O tempo investido é prova de esforço real, não achismo. Sinaliza que o material poupa esse mesmo tempo de quem lê.
+
+**Template:**
+```
+Passei [X horas/dias] analisando como [pessoa/empresa] alcançou [resultado].
+Reuni tudo num [framework/template/aula] que você pode usar hoje.
+```
+
+Só usar com tempo e resultado reais, sem número inventado.
+
+---
+
+### 1.8 Resultado de Grupo Específico + Mesmo Recurso
+
+**Por que funciona:** Mostra prova de que o método já funcionou pra um grupo parecido com o leitor, e oferece exatamente o mesmo recurso, sem versão diluída.
+
+**Template:**
+```
+Ajudei [grupo específico] a alcançar [resultado] usando [estratégia/ferramenta].
+Agora tô disponibilizando o mesmo [recurso], de graça.
+```
+
+---
+
+### 1.9 Tempo de Experiência + Audiência
+
+**Por que funciona:** Estabelece autoridade pela experiência acumulada antes de entregar o material. A pessoa sente que o conteúdo vem de repetição real, não teoria.
+
+**Template:**
+```
+Durante [X tempo] trabalhei com [audiência específica], pra alcançar [resultado].
+Bora te mostrar o que aprendi nisso 👇
+```
+
+---
+
 ## 2. Hooks de How-to / Técnico
 
 ### 2.1 Cena Concreta + Reviravolta
@@ -202,8 +240,9 @@ A solução inteligente: [o que você propõe].
 | Tipo de Post | Hook Recomendado |
 |---|---|
 | Lead Magnet com processo/automação | 1.1, 1.5 |
-| Lead Magnet com resultado de cliente confirmado | 1.2 |
+| Lead Magnet com resultado de cliente confirmado | 1.2, 1.8 |
 | Lead Magnet com dor operacional | 1.3, 1.4 |
+| Lead Magnet com estudo/análise que o Vitor fez | 1.7, 1.9 |
 | How-to técnico (dev/builder, sem CTA Taos) | 2.1, 2.2 |
 | Storytelling pessoal | 3.1, 3.2 |
 | Hot take / opinião forte | 4.1, 4.2 |
