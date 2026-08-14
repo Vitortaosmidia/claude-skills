@@ -1,7 +1,7 @@
 # Formatos de Lead Magnet
 
 Referência de formatos possíveis pro material que se entrega em troca do comentário.
-Usado no Step -1 (Ideação) do `SKILL.md`, depois de já ter o problema definido —
+Usado no Step -1 (Ideação) do `SKILL.md`, depois de já ter o problema definido:
 a pergunta aqui é *como entregar* a solução daquele problema.
 
 Nenhum formato é superior aos outros. O critério de escolha é: qual formato entrega o
@@ -69,5 +69,5 @@ produzir (ex: mais fácil gravar vídeo do que escrever um guia longo, ou vice-v
 3. Existe algo que já foi produzido (vídeo, planilha, estudo) que dá pra reaproveitar
    nesse formato, em vez de criar do zero?
 
-Sempre perguntar ao Vitor antes de fechar o formato — a tabela acima é ponto de
+Sempre perguntar ao Vitor antes de fechar o formato: a tabela acima é ponto de
 partida pra sugestão, não escolha automática.
