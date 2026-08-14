@@ -4,7 +4,7 @@
 
 **Goal:** Estender a skill `linkedin-writer` pra cobrir o ciclo completo de lead magnet (ideação → estrutura do material → copy → registro no Calendário de conteúdo), sem quebrar o fluxo existente pra quem já chega com material pronto.
 
-**Architecture:** Skill de conteúdo (prompt markdown), sem código executável. Dois arquivos de referência novos (`lead-magnet-formatos.md`, `lead-magnet-estrutura.md`), uma extensão de `hook-templates.md`, e edições em `SKILL.md` que adicionam um Step -1 (opcional, antes do Step 0 existente) e um Step 6 (opcional, depois do Step 5 existente), mais um branch condicional dentro do Step 3 existente. Não existe suíte de testes automatizada — verificação é leitura humana/agente do resultado contra os critérios do spec, e um dry-run com exemplo fictício.
+**Architecture:** Skill de conteúdo (prompt markdown), sem código executável. Dois arquivos de referência novos (`lead-magnet-formatos.md`, `lead-magnet-estrutura.md`), uma extensão de `hook-templates.md`, e edições em `SKILL.md` que adicionam um Step -1 (opcional, antes do Step 0 existente) e um Step 6 (opcional, depois do Step 5 existente), mais um branch condicional dentro do Step 3 existente. Não existe suíte de testes automatizada: verificação é leitura humana/agente do resultado contra os critérios do spec, e um dry-run com exemplo fictício.
 
 **Tech Stack:** Markdown puro. Step 6 usa as tools MCP `mcp__notion__API-retrieve-a-database`, `mcp__notion__API-post-page` e `mcp__notion__API-patch-block-children` (já disponíveis no ambiente).
 
@@ -13,12 +13,12 @@
 - Nunca inventar número, estatística ou resultado que o Vitor não confirmou como real (regra já vigente em `voice-personality.md` e `hook-templates.md`, vale igual pra todo conteúdo novo).
 - Nunca usar travessão (—) em nenhum texto gerado por esta skill (regra já vigente em `SKILL.md` "O que NUNCA fazer").
 - Todo novo trecho de `SKILL.md` deve seguir o padrão já existente no arquivo: `**Antes deste step, leia:**` antes de instruir leitura de reference, `**Aguarde a escolha do Vitor antes de seguir.**` sempre que o step apresenta opções pro Vitor escolher.
-- Nenhum valor de propriedade Notion (`Status`, `Canal`) pode ser hardcoded no SKILL.md — sempre consultado ao vivo via `API-retrieve-a-database` antes de criar a página (spec, seção Step 6, item 1).
-- Arquivo de referência `hook-templates.md` já numera hooks de lead magnet como `1.1` a `1.6` — os novos entram como `1.7`, `1.8`, `1.9`, mesmo formato (Por que funciona / Template / Exemplo).
+- Nenhum valor de propriedade Notion (`Status`, `Canal`) pode ser hardcoded no SKILL.md: sempre consultado ao vivo via `API-retrieve-a-database` antes de criar a página (spec, seção Step 6, item 1).
+- Arquivo de referência `hook-templates.md` já numera hooks de lead magnet como `1.1` a `1.6`; os novos entram como `1.7`, `1.8`, `1.9`, mesmo formato (Por que funciona / Template / Exemplo).
 
 ---
 
-### Task 1: Reference — Formatos de Lead Magnet
+### Task 1: Reference de Formatos de Lead Magnet
 
 **Files:**
 - Create: `linkedin-writer/references/lead-magnet-formatos.md`
@@ -121,7 +121,7 @@ git commit -m "linkedin-writer: add lead-magnet-formatos reference"
 
 ---
 
-### Task 2: Reference — Estrutura do Material
+### Task 2: Reference de Estrutura do Material
 
 **Files:**
 - Create: `linkedin-writer/references/lead-magnet-estrutura.md`
@@ -144,7 +144,7 @@ Step 5 do `SKILL.md`).
 Usado no Step -1 (quando o material ainda nem existe) e no Step 6 (pra preencher a
 seção "📄 Página de Entrega" da página no Notion).
 
-**Sempre um esqueleto, nunca o conteúdo final.** Esta skill entrega a estrutura —
+**Sempre um esqueleto, nunca o conteúdo final.** Esta skill entrega a estrutura:
 título de cada bloco e o que ele deve cobrir. Quem escreve o conteúdo real de cada
 bloco é o Vitor, ou uma sessão à parte depois que a estrutura estiver aprovada.
 
@@ -160,7 +160,7 @@ instrução; um guia linear não precisa).
 
 ### 2. Conteúdo principal (obrigatório)
 
-A entrega em si — o guia, a planilha, o vídeo, o que for. É o motivo da pessoa ter
+A entrega em si: o guia, a planilha, o vídeo, o que for. É o motivo da pessoa ter
 comentado. Estruturar em blocos/etapas quando o material tiver mais de um passo.
 
 ### 3. Links de apoio (opcional, use se existirem)
@@ -184,17 +184,17 @@ material terminar sem CTA. Padrão de 2 CTAs que já funciona pro Vitor:
 # [Título do material]
 
 ## Introdução
-[o que é / por que existe — só se o formato precisar de instrução de uso]
+[o que é / por que existe, só se o formato precisar de instrução de uso]
 
-## [Conteúdo principal — nome do bloco 1]
+## [Conteúdo principal: nome do bloco 1]
 [conteúdo]
 
-## [Conteúdo principal — nome do bloco 2, se houver]
+## [Conteúdo principal: nome do bloco 2, se houver]
 [conteúdo]
 
 ## Links de apoio
-- [link 1 — o que é]
-- [link 2 — o que é]
+- [link 1: o que é]
+- [link 2: o que é]
 
 ## E se você quiser ir além
 [CTA 1: comunidade/conteúdo]
@@ -227,7 +227,7 @@ git commit -m "linkedin-writer: add lead-magnet-estrutura reference"
 - Consumes: nenhuma (arquivo autocontido)
 - Produces: templates `1.7`, `1.8`, `1.9` na seção "1. Hooks de Lead Magnet",
   referenciados pelo Step 4 existente do `SKILL.md` (nenhuma mudança de código nesse
-  step é necessária — ele já lê o arquivo inteiro).
+  step é necessária, ele já lê o arquivo inteiro).
 
 - [ ] **Step 1: Inserir os 3 templates novos**
 
@@ -275,7 +275,7 @@ Passei [X horas/dias] analisando como [pessoa/empresa] alcançou [resultado].
 Reuni tudo num [framework/template/aula] que você pode usar hoje.
 ```
 
-Só usar com tempo e resultado reais — sem número inventado.
+Só usar com tempo e resultado reais, sem número inventado.
 
 ---
 
@@ -293,7 +293,7 @@ Agora tô disponibilizando o mesmo [recurso], de graça.
 
 ### 1.9 Tempo de Experiência + Audiência
 
-**Por que funciona:** Estabelece autoridade pela experiência acumulada antes de entregar o material — a pessoa sente que o conteúdo vem de repetição real, não teoria.
+**Por que funciona:** Estabelece autoridade pela experiência acumulada antes de entregar o material. A pessoa sente que o conteúdo vem de repetição real, não teoria.
 
 **Template:**
 ```
@@ -351,7 +351,7 @@ git commit -m "linkedin-writer: add 3 lead-magnet hook templates (1.7-1.9)"
 
 ---
 
-### Task 4: Wire up SKILL.md — Step -1, branch no Step 3, menção no Step 4, Step 6
+### Task 4: Wire up SKILL.md (Step -1, branch no Step 3, menção no Step 4, Step 6)
 
 **Files:**
 - Modify: `linkedin-writer/SKILL.md`
@@ -383,7 +383,7 @@ Substituir por:
 ```
 | `references/vitor-profile-background.md` | Background do Vitor/Taos AI, o que já foi feito, o que diferencia | Steps 3, 5 (quando ângulo pessoal for relevante) |
 | `references/lead-magnet-formatos.md` | Os 5 tipos de formato de material (escrito, visual, vídeo/áudio, interativo, vivo) | Step -1 |
-| `references/lead-magnet-estrutura.md` | Esqueleto do material que a pessoa recebe (não o post — o recurso em si) | Step -1, Step 6 |
+| `references/lead-magnet-estrutura.md` | Esqueleto do material que a pessoa recebe (não o post, o recurso em si) | Step -1, Step 6 |
 
 ---
 
@@ -392,7 +392,7 @@ Substituir por:
 Este step só roda quando o Vitor pede uma ideia de lead magnet sem ter material ainda
 (ex: "preciso de uma ideia de lead magnet", "não sei que lead magnet criar essa
 semana"). Se o Vitor já chegou com material, ideia ou transcript prontos, pule direto
-pro Step 0 — este step não é obrigatório no fluxo.
+pro Step 0: este step não é obrigatório no fluxo.
 
 **Antes deste step, leia:**
 1. `references/icp-ideal-customer-profile.md`
@@ -422,7 +422,7 @@ Vitor. Perguntar qual ele prefere (ou se já tem preferência, seguir com ela).
 **6. Propor o esqueleto do material.** Ler `references/lead-magnet-estrutura.md` e
 preencher o esqueleto pra esse problema+formato específico: título e o que cada bloco
 (Introdução, Conteúdo principal, Links de apoio, CTA) deve cobrir. Sem escrever o
-conteúdo final de cada bloco — só a estrutura.
+conteúdo final de cada bloco, só a estrutura.
 
 **Aguarde a aprovação do esqueleto antes de seguir.**
 
@@ -498,13 +498,13 @@ Melhor para: histórias de transformação. Funciona muito bem para cases de cli
 
 ### Framework de Lead Magnet
 
-Quando o post é lead magnet, não usar os quatro frameworks acima — usar direto esta
+Quando o post é lead magnet, não usar os quatro frameworks acima: usar direto esta
 estrutura, validada especificamente pra esse tipo de post:
 
 **Hook → Promessa → Solução → CTA**
 
 - **Hook**: mostra que o material é raro e valioso (ver templates 1.1-1.9 no Step 4)
-- **Promessa**: o que o leitor recebe, conectada diretamente ao hook — geralmente que a
+- **Promessa**: o que o leitor recebe, conectada diretamente ao hook, geralmente que a
   entrega é gratuita
 - **Solução**: lista escaneável do que tem dentro do material (bullets curtos, um por
   linha)
@@ -512,7 +512,7 @@ estrutura, validada especificamente pra esse tipo de post:
 
 Escreva o esqueleto (3-5 bullets) de como esse post específico preencheria cada uma
 dessas 4 partes, do mesmo jeito que os frameworks acima. Não precisa apresentar como
-"opção entre várias" — pra lead magnet essa é a estrutura, sem escolha de framework.
+"opção entre várias": pra lead magnet essa é a estrutura, sem escolha de framework.
 
 ---
 
@@ -540,7 +540,7 @@ Substituir por:
 
 **Antes deste step, leia:**
 1. `references/hook-templates.md` — leia com atenção. Estude cada categoria e template.
-   A seção "1. Hooks de Lead Magnet" tem 9 templates (1.1 a 1.9) — use a tabela
+   A seção "1. Hooks de Lead Magnet" tem 9 templates (1.1 a 1.9); use a tabela
    "Referência Rápida" no fim do arquivo pra escolher os mais adequados ao ângulo do
    post.
 2. `references/icp-ideal-customer-profile.md` (refresh nas dores do público)
@@ -587,14 +587,14 @@ este step.
 
 **1. Consultar o schema do banco.** Rodar `mcp__notion__API-retrieve-a-database` com
 `database_id` = `3b4d23fb-42db-801a-bae8-d4317821f230`. Ler as opções reais das
-propriedades `Status` e `Canal` (ou nomes equivalentes que aparecerem no schema — os
+propriedades `Status` e `Canal` (ou nomes equivalentes que aparecerem no schema: os
 nomes exatos das propriedades podem ter mudado desde este plano ser escrito). **Nunca
 assumir um valor de select sem ter lido o schema real nesta chamada.**
 
 Se a chamada falhar (404, permissão, etc): avisar o Vitor que o Notion não está
-acessível nesta sessão (geralmente sinal de conector preso no workspace errado — ver
+acessível nesta sessão (geralmente sinal de conector preso no workspace errado, ver
 `references/what-we-do-offer.md` se houver nota sobre isso, ou perguntar ao Vitor
-diretamente) e parar o Step 6 aqui. O post já foi entregue no Step 5 — isso não trava
+diretamente) e parar o Step 6 aqui. O post já foi entregue no Step 5, isso não trava
 o resultado principal.
 
 **2. Criar a página.** Rodar `mcp__notion__API-post-page` com:
@@ -602,24 +602,24 @@ o resultado principal.
 - `properties`: título = título do lead magnet; `Canal` = o valor equivalente a
   "LinkedIn" encontrado no schema; `Status` = o valor mais próximo de
   "rascunho"/"planejado" encontrado no schema (nunca o valor equivalente a
-  "Publicado" — esta skill não publica nada); `Data de Criação` = data de hoje, se essa
+  "Publicado", esta skill não publica nada); `Data de Criação` = data de hoje, se essa
   propriedade existir no schema.
 
 **3. Popular o corpo da página.** Rodar `mcp__notion__API-patch-block-children` no
 `block_id` da página recém-criada, adicionando um toggle block por seção, nesta ordem:
 
-- 📝 Descrição/Brief — resumo de 2-3 frases do problema e ICP atacados (do Step -1, se
+- 📝 Descrição/Brief: resumo de 2-3 frases do problema e ICP atacados (do Step -1, se
   rodou; se o Vitor trouxe material pronto sem passar pelo Step -1, resumir a partir do
   Step 1)
-- 🎯 Título e criativo — o título do lead magnet
-- 📄 Página de Entrega — o esqueleto de `references/lead-magnet-estrutura.md`,
+- 🎯 Título e criativo: o título do lead magnet
+- 📄 Página de Entrega: o esqueleto de `references/lead-magnet-estrutura.md`,
   preenchido pra esse material específico (reaproveitar o que foi produzido no Step -1,
   se rodou)
-- ✍️ Copy do post — o texto final do post, exatamente como saiu do Step 5
-- 🔗 Link do Tally — `🔲 preencher depois de criar o Tally`
-- 🖼️ Mídia do post — `🔲 preencher`
-- 💬 DMs de entrega — `🔲 preencher`
-- ✅ Checklist de publicação — lista com estes itens, todos desmarcados: "Brief
+- ✍️ Copy do post: o texto final do post, exatamente como saiu do Step 5
+- 🔗 Link do Tally: `🔲 preencher depois de criar o Tally`
+- 🖼️ Mídia do post: `🔲 preencher`
+- 💬 DMs de entrega: `🔲 preencher`
+- ✅ Checklist de publicação: lista com estes itens, todos desmarcados: "Brief
   estruturado", "Material criado e revisado", "Arquivos no Drive (pasta pública)",
   "Copy aprovada", "Tally criado", "Página de entrega publicada na web", "Redirect do
   Tally configurado e testado ponta a ponta", "Mídia do post finalizada", "Publicado no
@@ -704,6 +704,6 @@ pronto:
 3. Seguir até o Step 4 e confirmar que pelo menos 1 hook das opções 1.7-1.9 aparece
    entre as 10 sugeridas (não obrigatório usar, só confirmar que a skill sabe que elas
    existem).
-4. Step 6 só pode ser testado ao vivo numa sessão com o Notion no workspace certo —
+4. Step 6 só pode ser testado ao vivo numa sessão com o Notion no workspace certo:
    registrar esse teste como pendência pro Vitor, não bloquear a conclusão do plano por
    causa disso (mesma ressalva já registrada no spec).
